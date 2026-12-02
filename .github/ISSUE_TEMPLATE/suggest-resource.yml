@@ -1,0 +1,51 @@
+name: اقترح مصدرًا
+description: اقترح مصدرًا جديدًا لإضافته إلى قائمة البورصة المصرية
+title: "[اقتراح] "
+labels: ["اقتراح مصدر"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: اسم المصدر
+      placeholder: "مثال: قناة تحليل البورصة المصرية"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: رابط المصدر
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: القسم المقترح
+      options:
+        - مصادر رسمية
+        - تعليم
+        - شركات وساطة
+        - أدوات وبيانات
+        - قنوات يوتيوب ومحللون
+        - مجتمعات
+        - قسم آخر
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: وصف قصير للمصدر (سطر واحد)
+      placeholder: ما الذي يقدمه هذا المصدر؟ ولماذا يستحق أن يكون في القائمة؟
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: تأكيد
+      options:
+        - label: فتحت الرابط بنفسي وتأكدت أنه يعمل
+          required: true
+        - label: الوصف يطابق المحتوى الحقيقي للمصدر
+          required: true
+        - label: تأكدت أن المصدر غير موجود أصلًا في القائمة
+          required: true
